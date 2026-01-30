@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --secondary: #3b82f6;
+  --bg-main: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border-light: #e2e8f0;
+}
+
+body {
+  @apply bg-white text-slate-800 font-sans;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+.glass {
+  @apply bg-white border border-slate-200 shadow-sm;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400;
+}
+
+.btn-primary {
+  @apply px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-semibold transition-all shadow-md shadow-blue-500/10 active:scale-95 cursor-pointer flex items-center justify-center gap-2;
+}
+
+.btn-outline {
+  @apply px-6 py-2.5 border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl font-semibold transition-all active:scale-95 cursor-pointer flex items-center justify-center gap-2;
+}
+
+.card-hover {
+  @apply hover:border-blue-500/30 hover:shadow-xl transition-all duration-300;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
